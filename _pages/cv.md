@@ -30,9 +30,9 @@ Academic Experience
 Teaching/Mentoring Experience
 ------
 * DDA3600 Factor Investing
-  - Instructor (Fall 2024, 2025)
+  - Instructor (Fall 2024, 2025; Spring 2027)
 * DDA4080 Capstone Project
-  - Supervisor (Spring 2025, 2026)
+  - Supervisor (Spring 2025, 2026, 2027)
 * STA4020 Statistical Modeling in Financial Markets
   - Instructor (Fall 2024, 2026)
 * FIN6131 Portfolio and Asset Management
