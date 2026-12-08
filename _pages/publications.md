@@ -72,7 +72,7 @@ Journal Publications
 
 Working Papers
 ------
-* A surrogate optimization framework for buffer allocation under probabilistic waiting-time constraints (with S. B. Gershwin), 2026
+* A two-layer method for profit-maximizing buffer allocation under probabilistic waiting-time constraints (with S. B. Gershwin, Q. Xu, and Y. Zhou), 2026, submitted
 
 * ETF flow crowding and short-horizon market reversals (with Y. Liu), 2026
 
