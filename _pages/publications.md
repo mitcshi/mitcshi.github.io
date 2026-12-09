@@ -74,6 +74,8 @@ Working Papers
 ------
 * A two-layer method for profit-maximizing buffer allocation under probabilistic waiting-time constraints (with S. B. Gershwin, Q. Xu, and Y. Zhou), 2026, submitted
 
+* What travels with a green-origin CEO? Executive mobility and the selective portability of environmental governance capability (with X. Mou, Q. Geng, and R. Luo), 2026, under review
+
 * ETF flow crowding and short-horizon market reversals (with Y. Liu), 2026
 
 * Robust wind power interval forecasting via adaptive graph conformal inference under distribution shifts (with Y. Bian, J. Bao, S. Cao, and R. Luo), 2026, under review
