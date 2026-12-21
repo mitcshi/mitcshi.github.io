@@ -76,7 +76,7 @@ Working Papers
 
 * A two-layer method for profit-maximizing buffer allocation under probabilistic waiting-time constraints (with S. B. Gershwin, Q. Xu, and Y. Zhou), 2026, submitted
 
-* Operational carbon intensity and sectoral credit stress under NGFS short-term scenarios for China (with R. Luo and Q. Geng), 2026, submitted
+* Operational carbon intensity and sectoral credit stress under NGFS short-term scenarios for China (with R. Luo and Q. Geng), 2026, under review
 
 * What travels with a green-origin CEO? Executive mobility and the selective portability of environmental governance capability (with X. Mou, Q. Geng, and R. Luo), 2026, under review
 
